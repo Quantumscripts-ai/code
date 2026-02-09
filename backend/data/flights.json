@@ -1,0 +1,505 @@
+[
+    {
+        "id": "FL-10234",
+        "airline": "Emirates",
+        "airlineLogo": "https://logos-world.net/wp-content/uploads/2020/03/Emirates-Logo.png",
+        "flightNumber": "EK-201",
+        "origin": {
+            "city": "New York",
+            "airport": "JFK",
+            "terminal": "Terminal 4"
+        },
+        "destination": {
+            "city": "Dubai",
+            "airport": "DXB",
+            "terminal": "Terminal 3"
+        },
+        "departure": "2026-03-15T22:30:00Z",
+        "arrival": "2026-03-16T19:45:00Z",
+        "duration": "12h 15m",
+        "aircraft": "Airbus A380-800",
+        "classes": {
+            "economy": {
+                "price": 850,
+                "seatsAvailable": 45,
+                "amenities": [
+                    "Meal",
+                    "Entertainment",
+                    "USB Charging"
+                ]
+            },
+            "business": {
+                "price": 3200,
+                "seatsAvailable": 12,
+                "amenities": [
+                    "Lie-flat Seat",
+                    "Gourmet Dining",
+                    "Lounge Access",
+                    "Wi-Fi"
+                ]
+            },
+            "first": {
+                "price": 8500,
+                "seatsAvailable": 4,
+                "amenities": [
+                    "Private Suite",
+                    "Onboard Shower",
+                    "Chauffeur Service",
+                    "Gourmet Cuisine"
+                ]
+            }
+        },
+        "stops": 0,
+        "rating": 4.9,
+        "reviews": 2345
+    },
+    {
+        "id": "FL-10235",
+        "airline": "British Airways",
+        "airlineLogo": "https://logos-world.net/wp-content/uploads/2021/02/British-Airways-Logo.png",
+        "flightNumber": "BA-178",
+        "origin": {
+            "city": "New York",
+            "airport": "JFK",
+            "terminal": "Terminal 7"
+        },
+        "destination": {
+            "city": "London",
+            "airport": "LHR",
+            "terminal": "Terminal 5"
+        },
+        "departure": "2026-03-15T19:00:00Z",
+        "arrival": "2026-03-16T07:45:00Z",
+        "duration": "7h 45m",
+        "aircraft": "Boeing 777-300ER",
+        "classes": {
+            "economy": {
+                "price": 580,
+                "seatsAvailable": 78,
+                "amenities": [
+                    "Meal",
+                    "Entertainment",
+                    "Blanket"
+                ]
+            },
+            "business": {
+                "price": 2800,
+                "seatsAvailable": 18,
+                "amenities": [
+                    "Lie-flat Bed",
+                    "Fine Dining",
+                    "Lounge Access",
+                    "Priority Boarding"
+                ]
+            },
+            "first": {
+                "price": 7200,
+                "seatsAvailable": 6,
+                "amenities": [
+                    "Private Suite",
+                    "Spa Treatment",
+                    "Concierge Service"
+                ]
+            }
+        },
+        "stops": 0,
+        "rating": 4.7,
+        "reviews": 3456
+    },
+    {
+        "id": "FL-10236",
+        "airline": "Air France",
+        "airlineLogo": "https://logos-world.net/wp-content/uploads/2020/03/Air-France-Logo.png",
+        "flightNumber": "AF-007",
+        "origin": {
+            "city": "New York",
+            "airport": "JFK",
+            "terminal": "Terminal 1"
+        },
+        "destination": {
+            "city": "Paris",
+            "airport": "CDG",
+            "terminal": "Terminal 2E"
+        },
+        "departure": "2026-03-15T18:30:00Z",
+        "arrival": "2026-03-16T08:00:00Z",
+        "duration": "8h 30m",
+        "aircraft": "Airbus A350-900",
+        "classes": {
+            "economy": {
+                "price": 650,
+                "seatsAvailable": 56,
+                "amenities": [
+                    "French Cuisine",
+                    "Entertainment",
+                    "Amenity Kit"
+                ]
+            },
+            "business": {
+                "price": 3100,
+                "seatsAvailable": 14,
+                "amenities": [
+                    "Full-flat Seat",
+                    "Champagne Service",
+                    "Lounge Access"
+                ]
+            },
+            "first": {
+                "price": 8200,
+                "seatsAvailable": 2,
+                "amenities": [
+                    "La Première Suite",
+                    "Michelin-Star Chef Menu",
+                    "Limousine Transfer"
+                ]
+            }
+        },
+        "stops": 0,
+        "rating": 4.8,
+        "reviews": 2890
+    },
+    {
+        "id": "FL-10237",
+        "airline": "Japan Airlines",
+        "airlineLogo": "https://logos-world.net/wp-content/uploads/2020/03/Japan-Airlines-Logo.png",
+        "flightNumber": "JL-005",
+        "origin": {
+            "city": "New York",
+            "airport": "JFK",
+            "terminal": "Terminal 1"
+        },
+        "destination": {
+            "city": "Tokyo",
+            "airport": "NRT",
+            "terminal": "Terminal 2"
+        },
+        "departure": "2026-03-15T13:00:00Z",
+        "arrival": "2026-03-16T17:20:00Z",
+        "duration": "14h 20m",
+        "aircraft": "Boeing 787-9 Dreamliner",
+        "classes": {
+            "economy": {
+                "price": 1200,
+                "seatsAvailable": 32,
+                "amenities": [
+                    "Japanese Cuisine",
+                    "Sky Suite",
+                    "Entertainment"
+                ]
+            },
+            "business": {
+                "price": 5800,
+                "seatsAvailable": 8,
+                "amenities": [
+                    "JAL Sky Suite III",
+                    "Kaiseki Dining",
+                    "Lounge Access"
+                ]
+            },
+            "first": {
+                "price": 12500,
+                "seatsAvailable": 2,
+                "amenities": [
+                    "Private Suite",
+                    "Exclusive Lounge",
+                    "Personalized Service"
+                ]
+            }
+        },
+        "stops": 0,
+        "rating": 4.9,
+        "reviews": 1876
+    },
+    {
+        "id": "FL-10238",
+        "airline": "Singapore Airlines",
+        "airlineLogo": "https://logos-world.net/wp-content/uploads/2020/03/Singapore-Airlines-Logo.png",
+        "flightNumber": "SQ-025",
+        "origin": {
+            "city": "New York",
+            "airport": "JFK",
+            "terminal": "Terminal 4"
+        },
+        "destination": {
+            "city": "Singapore",
+            "airport": "SIN",
+            "terminal": "Terminal 3"
+        },
+        "departure": "2026-03-15T00:05:00Z",
+        "arrival": "2026-03-16T06:25:00Z",
+        "duration": "18h 20m",
+        "aircraft": "Airbus A350-900 ULR",
+        "classes": {
+            "economy": {
+                "price": 980,
+                "seatsAvailable": 42,
+                "amenities": [
+                    "Book The Cook",
+                    "Entertainment",
+                    "Comfort Kit"
+                ]
+            },
+            "business": {
+                "price": 5200,
+                "seatsAvailable": 10,
+                "amenities": [
+                    "Flat Bed",
+                    "Dom Pérignon",
+                    "Lounge Access"
+                ]
+            },
+            "first": {
+                "price": 11800,
+                "seatsAvailable": 3,
+                "amenities": [
+                    "Suites Class",
+                    "Private Cabin",
+                    "Turn-down Service"
+                ]
+            }
+        },
+        "stops": 0,
+        "rating": 4.9,
+        "reviews": 2234
+    },
+    {
+        "id": "FL-10239",
+        "airline": "Garuda Indonesia",
+        "airlineLogo": "https://logos-world.net/wp-content/uploads/2023/01/Garuda-Indonesia-Logo.png",
+        "flightNumber": "GA-875",
+        "origin": {
+            "city": "Singapore",
+            "airport": "SIN",
+            "terminal": "Terminal 3"
+        },
+        "destination": {
+            "city": "Bali",
+            "airport": "DPS",
+            "terminal": "International"
+        },
+        "departure": "2026-03-16T14:30:00Z",
+        "arrival": "2026-03-16T17:15:00Z",
+        "duration": "2h 45m",
+        "aircraft": "Boeing 737-800",
+        "classes": {
+            "economy": {
+                "price": 280,
+                "seatsAvailable": 89,
+                "amenities": [
+                    "Meal",
+                    "Entertainment",
+                    "Priority Check-in"
+                ]
+            },
+            "business": {
+                "price": 650,
+                "seatsAvailable": 16,
+                "amenities": [
+                    "Wide Seat",
+                    "Premium Dining",
+                    "Lounge Access"
+                ]
+            }
+        },
+        "stops": 0,
+        "rating": 4.6,
+        "reviews": 1456
+    },
+    {
+        "id": "FL-10240",
+        "airline": "Qantas",
+        "airlineLogo": "https://logos-world.net/wp-content/uploads/2020/03/Qantas-Logo.png",
+        "flightNumber": "QF-12",
+        "origin": {
+            "city": "Los Angeles",
+            "airport": "LAX",
+            "terminal": "International"
+        },
+        "destination": {
+            "city": "Sydney",
+            "airport": "SYD",
+            "terminal": "Terminal 1"
+        },
+        "departure": "2026-03-15T21:30:00Z",
+        "arrival": "2026-03-17T07:00:00Z",
+        "duration": "15h 30m",
+        "aircraft": "Airbus A380-800",
+        "classes": {
+            "economy": {
+                "price": 1450,
+                "seatsAvailable": 38,
+                "amenities": [
+                    "Australian Wine",
+                    "Entertainment",
+                    "Snack Bar"
+                ]
+            },
+            "business": {
+                "price": 6200,
+                "seatsAvailable": 12,
+                "amenities": [
+                    "Fully Flat Bed",
+                    "Neil Perry Menu",
+                    "Lounge Access"
+                ]
+            },
+            "first": {
+                "price": 14000,
+                "seatsAvailable": 4,
+                "amenities": [
+                    "First Suite",
+                    "Onboard Lounge",
+                    "Pajamas"
+                ]
+            }
+        },
+        "stops": 0,
+        "rating": 4.8,
+        "reviews": 1987
+    },
+    {
+        "id": "FL-10241",
+        "airline": "Lufthansa",
+        "airlineLogo": "https://logos-world.net/wp-content/uploads/2020/04/Lufthansa-Logo.png",
+        "flightNumber": "LH-401",
+        "origin": {
+            "city": "New York",
+            "airport": "JFK",
+            "terminal": "Terminal 1"
+        },
+        "destination": {
+            "city": "Rome",
+            "airport": "FCO",
+            "terminal": "Terminal 3"
+        },
+        "departure": "2026-03-15T16:45:00Z",
+        "arrival": "2026-03-16T08:30:00Z",
+        "duration": "9h 45m",
+        "aircraft": "Airbus A340-600",
+        "classes": {
+            "economy": {
+                "price": 720,
+                "seatsAvailable": 67,
+                "amenities": [
+                    "Bavarian Cuisine",
+                    "Entertainment",
+                    "Amenity Kit"
+                ]
+            },
+            "business": {
+                "price": 3400,
+                "seatsAvailable": 15,
+                "amenities": [
+                    "Full-flat Seat",
+                    "Senator Lounge",
+                    "Premium Dining"
+                ]
+            }
+        },
+        "stops": 1,
+        "stopDetails": [
+            {
+                "airport": "FRA",
+                "city": "Frankfurt",
+                "layover": "2h 15m"
+            }
+        ],
+        "rating": 4.6,
+        "reviews": 2156
+    },
+    {
+        "id": "FL-10242",
+        "airline": "Iberia",
+        "airlineLogo": "https://logos-world.net/wp-content/uploads/2021/09/Iberia-Logo.png",
+        "flightNumber": "IB-6253",
+        "origin": {
+            "city": "New York",
+            "airport": "JFK",
+            "terminal": "Terminal 7"
+        },
+        "destination": {
+            "city": "Barcelona",
+            "airport": "BCN",
+            "terminal": "Terminal 1"
+        },
+        "departure": "2026-03-15T17:20:00Z",
+        "arrival": "2026-03-16T07:15:00Z",
+        "duration": "8h 55m",
+        "aircraft": "Airbus A330-300",
+        "classes": {
+            "economy": {
+                "price": 620,
+                "seatsAvailable": 54,
+                "amenities": [
+                    "Spanish Cuisine",
+                    "Entertainment",
+                    "Comfort Kit"
+                ]
+            },
+            "business": {
+                "price": 2900,
+                "seatsAvailable": 11,
+                "amenities": [
+                    "Fully Flat Bed",
+                    "Tapas Menu",
+                    "Lounge Access"
+                ]
+            }
+        },
+        "stops": 0,
+        "rating": 4.5,
+        "reviews": 1678
+    },
+    {
+        "id": "FL-10243",
+        "airline": "Delta Air Lines",
+        "airlineLogo": "https://logos-world.net/wp-content/uploads/2021/03/Delta-Air-Lines-Logo.png",
+        "flightNumber": "DL-468",
+        "origin": {
+            "city": "Los Angeles",
+            "airport": "LAX",
+            "terminal": "Terminal 2"
+        },
+        "destination": {
+            "city": "Tokyo",
+            "airport": "HND",
+            "terminal": "Terminal 3"
+        },
+        "departure": "2026-03-15T12:15:00Z",
+        "arrival": "2026-03-16T16:50:00Z",
+        "duration": "11h 35m",
+        "aircraft": "Airbus A350-900",
+        "classes": {
+            "economy": {
+                "price": 1050,
+                "seatsAvailable": 48,
+                "amenities": [
+                    "Meal Selection",
+                    "Delta Studio",
+                    "USB Power"
+                ]
+            },
+            "premium_economy": {
+                "price": 1850,
+                "seatsAvailable": 22,
+                "amenities": [
+                    "Extra Legroom",
+                    "Premium Meals",
+                    "Priority Boarding"
+                ]
+            },
+            "business": {
+                "price": 5100,
+                "seatsAvailable": 9,
+                "amenities": [
+                    "Delta One Suite",
+                    "Chef-curated Menu",
+                    "Sky Club Access"
+                ]
+            }
+        },
+        "stops": 0,
+        "rating": 4.7,
+        "reviews": 2567
+    }
+]

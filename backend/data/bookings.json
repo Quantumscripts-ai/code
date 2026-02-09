@@ -1,0 +1,236 @@
+[
+    {
+        "id": "BK-2026-001234",
+        "userId": "usr-001",
+        "flightId": "FL-10234",
+        "status": "confirmed",
+        "createdAt": "2026-01-20T14:32:00Z",
+        "passengers": [
+            {
+                "firstName": "John",
+                "lastName": "Smith",
+                "dateOfBirth": "1985-06-15",
+                "passportNumber": "US12345678",
+                "seatNumber": "1A",
+                "class": "first",
+                "mealPreference": "Vegetarian"
+            }
+        ],
+        "payment": {
+            "method": "credit_card",
+            "cardLast4": "4242",
+            "amount": 8500,
+            "currency": "USD",
+            "status": "completed",
+            "transactionId": "TXN-98765432"
+        },
+        "extras": {
+            "loungeAccess": true,
+            "chauffeurService": true,
+            "extraBaggage": 0,
+            "travelInsurance": true
+        },
+        "advisor": {
+            "name": "Sarah Mitchell",
+            "email": "sarah.m@skyway.com",
+            "phone": "+1-555-SKY-HELP"
+        }
+    },
+    {
+        "id": "BK-2026-001235",
+        "userId": "usr-002",
+        "flightId": "FL-10235",
+        "status": "confirmed",
+        "createdAt": "2026-01-22T09:15:00Z",
+        "passengers": [
+            {
+                "firstName": "Sarah",
+                "lastName": "Johnson",
+                "dateOfBirth": "1990-03-22",
+                "passportNumber": "US23456789",
+                "seatNumber": "12C",
+                "class": "business",
+                "mealPreference": "Standard"
+            }
+        ],
+        "payment": {
+            "method": "credit_card",
+            "cardLast4": "1234",
+            "amount": 2800,
+            "currency": "USD",
+            "status": "completed",
+            "transactionId": "TXN-87654321"
+        },
+        "extras": {
+            "loungeAccess": true,
+            "chauffeurService": false,
+            "extraBaggage": 1,
+            "travelInsurance": true
+        },
+        "advisor": {
+            "name": "James Rodriguez",
+            "email": "james.r@skyway.com",
+            "phone": "+1-555-SKY-HELP"
+        }
+    },
+    {
+        "id": "BK-2026-001236",
+        "userId": "usr-003",
+        "flightId": "FL-10237",
+        "status": "confirmed",
+        "createdAt": "2026-01-25T16:45:00Z",
+        "passengers": [
+            {
+                "firstName": "Michael",
+                "lastName": "Chen",
+                "dateOfBirth": "1982-11-08",
+                "passportNumber": "US34567890",
+                "seatNumber": "2K",
+                "class": "first",
+                "mealPreference": "Asian Vegetarian"
+            },
+            {
+                "firstName": "Lisa",
+                "lastName": "Chen",
+                "dateOfBirth": "1984-04-12",
+                "passportNumber": "US34567891",
+                "seatNumber": "2A",
+                "class": "first",
+                "mealPreference": "Asian Vegetarian"
+            }
+        ],
+        "payment": {
+            "method": "bank_transfer",
+            "amount": 25000,
+            "currency": "USD",
+            "status": "completed",
+            "transactionId": "TXN-76543210"
+        },
+        "extras": {
+            "loungeAccess": true,
+            "chauffeurService": true,
+            "extraBaggage": 2,
+            "travelInsurance": true
+        },
+        "advisor": {
+            "name": "Emily Wong",
+            "email": "emily.w@skyway.com",
+            "phone": "+1-555-SKY-HELP"
+        }
+    },
+    {
+        "id": "BK-2026-001237",
+        "userId": "usr-004",
+        "flightId": "FL-10236",
+        "status": "pending",
+        "createdAt": "2026-02-05T11:20:00Z",
+        "passengers": [
+            {
+                "firstName": "Emma",
+                "lastName": "Wilson",
+                "dateOfBirth": "1995-07-30",
+                "passportNumber": "UK45678901",
+                "seatNumber": "14A",
+                "class": "economy",
+                "mealPreference": "Halal"
+            }
+        ],
+        "payment": {
+            "method": "credit_card",
+            "cardLast4": "5678",
+            "amount": 650,
+            "currency": "USD",
+            "status": "pending",
+            "transactionId": null
+        },
+        "extras": {
+            "loungeAccess": false,
+            "chauffeurService": false,
+            "extraBaggage": 1,
+            "travelInsurance": true
+        },
+        "advisor": {
+            "name": "Sarah Mitchell",
+            "email": "sarah.m@skyway.com",
+            "phone": "+1-555-SKY-HELP"
+        }
+    },
+    {
+        "id": "BK-2026-001238",
+        "userId": "usr-005",
+        "flightId": "FL-10240",
+        "status": "confirmed",
+        "createdAt": "2026-02-01T08:00:00Z",
+        "passengers": [
+            {
+                "firstName": "David",
+                "lastName": "Martinez",
+                "dateOfBirth": "1978-12-03",
+                "passportNumber": "US56789012",
+                "seatNumber": "3F",
+                "class": "first",
+                "mealPreference": "Kosher"
+            }
+        ],
+        "payment": {
+            "method": "credit_card",
+            "cardLast4": "9876",
+            "amount": 14000,
+            "currency": "USD",
+            "status": "completed",
+            "transactionId": "TXN-65432109"
+        },
+        "extras": {
+            "loungeAccess": true,
+            "chauffeurService": true,
+            "extraBaggage": 3,
+            "travelInsurance": true
+        },
+        "advisor": {
+            "name": "James Rodriguez",
+            "email": "james.r@skyway.com",
+            "phone": "+1-555-SKY-HELP"
+        }
+    },
+    {
+        "id": "BK-2026-001239",
+        "userId": "usr-001",
+        "flightId": "FL-10238",
+        "status": "cancelled",
+        "createdAt": "2026-01-10T13:45:00Z",
+        "cancelledAt": "2026-01-15T10:30:00Z",
+        "cancellationReason": "Change of travel plans",
+        "passengers": [
+            {
+                "firstName": "John",
+                "lastName": "Smith",
+                "dateOfBirth": "1985-06-15",
+                "passportNumber": "US12345678",
+                "seatNumber": "5A",
+                "class": "business",
+                "mealPreference": "Vegetarian"
+            }
+        ],
+        "payment": {
+            "method": "credit_card",
+            "cardLast4": "4242",
+            "amount": 5200,
+            "currency": "USD",
+            "status": "refunded",
+            "transactionId": "TXN-54321098",
+            "refundAmount": 4680,
+            "refundedAt": "2026-01-18T09:00:00Z"
+        },
+        "extras": {
+            "loungeAccess": true,
+            "chauffeurService": false,
+            "extraBaggage": 0,
+            "travelInsurance": true
+        },
+        "advisor": {
+            "name": "Sarah Mitchell",
+            "email": "sarah.m@skyway.com",
+            "phone": "+1-555-SKY-HELP"
+        }
+    }
+]

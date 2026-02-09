@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="SkyWay - Your personalized flight booking experience. Discover seamless travel with curated destinations and expert guidance.">
+    <title>SkyWay | Flight Booking, Tailored To You</title>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/globals.css">
+    <link rel="stylesheet" href="css/glassmorphism.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/hero.css">
+    <link rel="stylesheet" href="css/sections.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%231E2A4A'><path d='M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z'/></svg>">
+</head>
+
+<body>
+    <!-- ============ NAVBAR ============ -->
+    <nav class="navbar" id="navbar">
+        <a href="#" class="nav-logo">
+            <div class="nav-logo-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                        d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z" />
+                </svg>
+            </div>
+            SKYWAY
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="#destinations" class="nav-link">Destinations</a></li>
+            <li><a href="dashboard.html#search" class="nav-link">Search Flights</a></li>
+            <li><a href="#process" class="nav-link">How It Works</a></li>
+            <li><a href="#intro" class="nav-link">About</a></li>
+        </ul>
+
+        <div class="nav-right">
+            <span class="nav-currency">$</span>
+            <a href="login.html" class="nav-login">Log In</a>
+            <a href="signup.html" class="nav-cta">Sign Up</a>
+        </div>
+
+        <div class="nav-toggle" id="navToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- ============ HERO SECTION ============ -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1920&q=80"
+                alt="Airplane flying above clouds at sunset">
+        </div>
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <h1 class="hero-title">
+                Flight Booking,<br>
+                Tailored To You.
+            </h1>
+            <a href="dashboard.html" class="hero-cta">
+                Create your perfect journey
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+            </a>
+        </div>
+
+        <div class="hero-scroll">
+            <div class="hero-scroll-icon">
+                <div class="hero-scroll-dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ STATS SECTION ============ -->
+    <section class="stats-section reveal" id="stats">
+        <h2 class="stats-heading">
+            There are more than 500 airlines available for booking, but we only work with the very best 5%.
+        </h2>
+        <p class="stats-body">
+            We handpick the finest flights and personalise every detail to perfection. Our friendly experts ensure a
+            seamless journey from start to finish, creating unforgettable memories every step of the way. Trust us to
+            deliver the ultimate travel experience customised just for you.
+        </p>
+        <div class="stats-rating">
+            <div class="stats-stars">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                    <path
+                        d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                    <path
+                        d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                    <path
+                        d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                    <path
+                        d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                    <path
+                        d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                </svg>
+            </div>
+            <span class="stats-rating-text">Average review rating 4.9</span>
+        </div>
+    </section>
+
+    <!-- ============ INTRO SECTION ============ -->
+    <section class="intro-section reveal" id="intro">
+        <div class="intro-top">
+            <div class="intro-left">
+                <span class="intro-label">Introducing SkyWay</span>
+                <h2 class="intro-heading">Your Impartial<br>Flight Experts</h2>
+            </div>
+            <div class="intro-text">
+                <p>Fly from city to city exploring the world's most stunning destinations aboard flights curated just
+                    for you.</p>
+                <p>Aviation – the ultimate travel experience for business travelers, families, and adventure seekers
+                    alike.</p>
+            </div>
+        </div>
+
+        <div class="intro-bottom">
+            <div class="intro-feature">
+                <h2>Use our Experience Builder to put us to the test!</h2>
+                <p>With a selection of <strong>premium airlines</strong> to choose from, including
+                    <strong>economy</strong>, <strong>business</strong> and <strong>first class</strong> options, we
+                    have everything you need for the <strong>journey of a lifetime</strong>.
+                </p>
+                <a href="dashboard.html" class="btn btn-outline-white">Get Started</a>
+            </div>
+            <div class="intro-image">
+                <img src="https://images.unsplash.com/photo-1500835556837-99ac94a94552?w=800&q=80"
+                    alt="Aerial view of island destination">
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ DESTINATIONS SECTION ============ -->
+    <section class="destinations-section" id="destinations">
+        <div class="destinations-header">
+            <h2 class="destinations-title">Explore our top flight destinations</h2>
+            <button class="pause-btn" id="pauseBtn">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                    <rect x="6" y="4" width="4" height="16"></rect>
+                    <rect x="14" y="4" width="4" height="16"></rect>
+                </svg>
+                <span>Pause</span>
+            </button>
+        </div>
+
+        <div class="destinations-carousel" id="carousel">
+            <!-- First set -->
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600&q=80" alt="Paris">
+                <div class="destination-card-overlay"></div>
+                <span class="destination-name">Paris</span>
+            </div>
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=600&q=80" alt="London">
+                <div class="destination-card-overlay"></div>
+                <span class="destination-name">London</span>
+            </div>
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=600&q=80" alt="Tokyo">
+                <div class="destination-card-overlay"></div>
+                <span class="destination-name">Tokyo</span>
+            </div>
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&q=80" alt="Dubai">
+                <div class="destination-card-overlay"></div>
+                <span class="destination-name">Dubai</span>
+            </div>
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=600&q=80" alt="New York">
+                <div class="destination-card-overlay"></div>
+                <span class="destination-name">New York</span>
+            </div>
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600&q=80" alt="Bali">
+                <div class="destination-card-overlay"></div>
+                <span class="destination-name">Bali</span>
+            </div>
+            <!-- Duplicate for seamless loop -->
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600&q=80" alt="Paris">
+                <div class="destination-card-overlay"></div>
+                <span class="destination-name">Paris</span>
+            </div>
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=600&q=80" alt="London">
+                <div class="destination-card-overlay"></div>
+                <span class="destination-name">London</span>
+            </div>
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=600&q=80" alt="Tokyo">
+                <div class="destination-card-overlay"></div>
+                <span class="destination-name">Tokyo</span>
+            </div>
+            <div class="destination-card">
+                <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&q=80" alt="Dubai">
+                <div class="destination-card-overlay"></div>
+                <span class="destination-name">Dubai</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ PROCESS SECTION ============ -->
+    <section class="process-section reveal" id="process">
+        <div class="process-header">
+            <h2 class="process-title">How It Works</h2>
+        </div>
+
+        <div class="process-steps">
+            <div class="process-step">
+                <div class="process-step-number">1</div>
+                <h3>Browse</h3>
+                <p>You don't need to know anything about flights – that's what we're here for! Use our intuitive search
+                    to start your journey.</p>
+            </div>
+            <div class="process-step">
+                <div class="process-step-number">2</div>
+                <h3>Your Advisor</h3>
+                <p>You'll get assigned a personal flight advisor to guide you through every stage. Our experts have
+                    years of experience finding the perfect flights.</p>
+            </div>
+            <div class="process-step">
+                <div class="process-step-number">3</div>
+                <h3>Refine</h3>
+                <p>Review the options and tell your advisor if any adjustments are needed. We'll fine-tune until we find
+                    your perfect match.</p>
+            </div>
+            <div class="process-step">
+                <div class="process-step-number">4</div>
+                <h3>Book & Fly</h3>
+                <p>Once you're happy, it's time to book! Simply pay securely, and our operations team will ensure smooth
+                    sailing from departure to landing.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS SECTION ============ -->
+    <section class="testimonials-section reveal" id="testimonials">
+        <p class="testimonial-quote">
+            "Flawless process—our advisor Sarah was amazing! She found us the perfect flights for our honeymoon trip."
+        </p>
+        <span class="testimonial-author">— Connie & James, New York</span>
+    </section>
+
+    <!-- ============ CTA SECTION ============ -->
+    <section class="cta-section" id="cta">
+        <div class="cta-bg">
+            <img src="https://images.unsplash.com/photo-1464037866556-6812c9d1c72e?w=1920&q=80"
+                alt="Airplane wing at sunset">
+        </div>
+        <div class="cta-overlay"></div>
+
+        <div class="cta-content">
+            <h2 class="cta-title">Ready to Start Your Journey?</h2>
+            <p class="cta-text">Let us craft your perfect flight experience. Our experts are standing by.</p>
+            <a href="dashboard.html" class="btn btn-outline-white">Book Your Flight</a>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer" id="footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z" />
+                    </svg>
+                    SKYWAY
+                </div>
+                <p class="footer-tagline">Unforgettable flight experiences, tailored to you. We handpick the best
+                    airlines and personalise every journey.</p>
+            </div>
+
+            <div class="footer-column">
+                <h4>Destinations</h4>
+                <ul>
+                    <li><a href="#">Paris</a></li>
+                    <li><a href="#">London</a></li>
+                    <li><a href="#">Tokyo</a></li>
+                    <li><a href="#">Dubai</a></li>
+                    <li><a href="#">New York</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">FAQs</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Live Chat</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#">About SkyWay</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Press</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span class="footer-copyright">© 2026 SkyWay. All rights reserved.</span>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chat Widget -->
+    <button class="chat-widget" id="chatWidget" style="
+        position: fixed;
+        bottom: 24px;
+        left: 24px;
+        width: 56px;
+        height: 56px;
+        border-radius: 50%;
+        background: var(--color-accent);
+        border: none;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 4px 20px rgba(91, 108, 255, 0.4);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        z-index: 999;
+    ">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white"
+            stroke-width="2">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+        </svg>
+    </button>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>

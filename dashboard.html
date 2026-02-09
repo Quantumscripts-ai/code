@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SkyWay Dashboard - Manage your flights and bookings with ease.">
+    <title>Dashboard | SkyWay</title>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/globals.css">
+    <link rel="stylesheet" href="css/glassmorphism.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%231E2A4A'><path d='M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z'/></svg>">
+</head>
+
+<body>
+    <div class="dashboard">
+        <!-- ============ SIDEBAR ============ -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <a href="index.html" class="sidebar-logo">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <path
+                            d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z" />
+                    </svg>
+                    SKYWAY
+                </a>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="#" class="sidebar-link active" data-view="dashboard">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                        <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                    </svg>
+                    Dashboard
+                </a>
+                <a href="#" class="sidebar-link" data-view="search">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                    Search Flights
+                </a>
+                <a href="#" class="sidebar-link" data-view="trips">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <path
+                            d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z" />
+                    </svg>
+                    My Trips
+                </a>
+                <a href="#" class="sidebar-link" data-view="status">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                    Check Status
+                </a>
+                <a href="#" class="sidebar-link" data-view="wallet">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect>
+                        <line x1="1" y1="10" x2="23" y2="10"></line>
+                    </svg>
+                    Wallet
+                </a>
+                <a href="#" class="sidebar-link" data-view="rewards">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    </svg>
+                    Rewards
+                </a>
+                <a href="#" class="sidebar-link">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <circle cx="12" cy="12" r="3"></circle>
+                        <path
+                            d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z">
+                        </path>
+                    </svg>
+                    Settings
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="sidebar-user">
+                    <div class="sidebar-avatar">JD</div>
+                    <div class="sidebar-user-info">
+                        <h4>John Doe</h4>
+                        <span>Platinum Member</span>
+                    </div>
+                </div>
+                <a href="login.html" class="logout-link">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+                        <polyline points="16 17 21 12 16 7"></polyline>
+                        <line x1="21" y1="12" x2="9" y2="12"></line>
+                    </svg>
+                </a>
+            </div>
+        </aside>
+
+        <!-- ============ MAIN CONTENT ============ -->
+        <main class="dashboard-main">
+            <!-- Header -->
+            <header class="dashboard-header">
+                <h1 id="viewTitle">Welcome back, John</h1>
+                <div class="dashboard-header-right">
+                    <div class="dashboard-search">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                        <input type="text" placeholder="Search flights, bookings...">
+                    </div>
+                    <button class="notification-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2">
+                            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                            <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+                        </svg>
+                        <span class="notification-badge"></span>
+                    </button>
+                    <button class="profile-btn">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop"
+                            alt="Profile">
+                    </button>
+                </div>
+            </header>
+
+            <!-- ============ DASHBOARD VIEW ============ -->
+            <div id="dashboardView" class="view-section active">
+                <!-- Stats Grid -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-card-header">
+                            <div class="stat-card-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <path
+                                        d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z" />
+                                </svg>
+                            </div>
+                            <span class="stat-card-trend positive">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                                    <polyline points="17 6 23 6 23 12"></polyline>
+                                </svg>
+                                +1
+                            </span>
+                        </div>
+                        <div class="stat-card-value">3</div>
+                        <div class="stat-card-label">Upcoming Flights</div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-card-header">
+                            <div class="stat-card-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <polygon
+                                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                    </polygon>
+                                </svg>
+                            </div>
+                            <span class="stat-card-trend positive">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                                    <polyline points="17 6 23 6 23 12"></polyline>
+                                </svg>
+                                +12%
+                            </span>
+                        </div>
+                        <div class="stat-card-value">45,230</div>
+                        <div class="stat-card-label">Miles Earned</div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-card-header">
+                            <div class="stat-card-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <line x1="12" y1="1" x2="12" y2="23"></line>
+                                    <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                                </svg>
+                            </div>
+                            <span class="stat-card-trend positive">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                                    <polyline points="17 6 23 6 23 12"></polyline>
+                                </svg>
+                                +$200
+                            </span>
+                        </div>
+                        <div class="stat-card-value">$1,250</div>
+                        <div class="stat-card-label">Total Savings</div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-card-header">
+                            <div class="stat-card-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="stat-card-value">Platinum</div>
+                        <div class="stat-card-label">Loyalty Status</div>
+                    </div>
+                </div>
+
+                <!-- Flight Card -->
+                <div class="flight-card">
+                    <div class="flight-card-header">
+                        <h2>Next Flight</h2>
+                        <a href="#" class="view-all-link" data-view="trips">
+                            View All
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="9 18 15 12 9 6"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <div class="flight-timeline">
+                        <div class="flight-point">
+                            <div class="flight-point-code">JFK</div>
+                            <div class="flight-point-name">New York</div>
+                            <div class="flight-point-time">11:30 AM</div>
+                        </div>
+
+                        <div class="flight-path">
+                            <div class="flight-path-line">
+                                <div class="flight-path-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                        <path
+                                            d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z" />
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flight-point">
+                            <div class="flight-point-code">LHR</div>
+                            <div class="flight-point-name">London</div>
+                            <div class="flight-point-time">7:30 PM</div>
+                        </div>
+                    </div>
+
+                    <div class="flight-details">
+                        <div class="flight-detail">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                <line x1="16" y1="2" x2="16" y2="6"></line>
+                                <line x1="8" y1="2" x2="8" y2="6"></line>
+                                <line x1="3" y1="10" x2="21" y2="10"></line>
+                            </svg>
+                            March 15, 2026
+                        </div>
+                        <div class="flight-detail">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z" />
+                            </svg>
+                            British Airways BA 117
+                        </div>
+                        <div class="flight-detail">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                            </svg>
+                            Business Class
+                        </div>
+                    </div>
+
+                    <div class="flight-actions">
+                        <button class="btn btn-primary">Check-in</button>
+                        <button class="btn btn-outline">Manage Booking</button>
+                        <button class="btn btn-outline">Download Ticket</button>
+                        <button class="btn btn-outline">Add to Calendar</button>
+                    </div>
+                </div>
+
+                <!-- Bookings Table -->
+                <div class="bookings-card">
+                    <div class="flight-card-header">
+                        <h2>Recent Bookings</h2>
+                        <a href="#" class="view-all-link" data-view="trips">
+                            View All
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="9 18 15 12 9 6"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <table class="bookings-table">
+                        <thead>
+                            <tr>
+                                <th>Route</th>
+                                <th>Date</th>
+                                <th>Airline</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <div class="route-cell">
+                                        NYC
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2">
+                                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                                            <polyline points="12 5 19 12 12 19"></polyline>
+                                        </svg>
+                                        LON
+                                    </div>
+                                </td>
+                                <td>Mar 15, 2026</td>
+                                <td>British Airways</td>
+                                <td><span class="status-badge confirmed">Confirmed</span></td>
+                                <td><button class="view-btn">View</button></td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="route-cell">
+                                        LON
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2">
+                                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                                            <polyline points="12 5 19 12 12 19"></polyline>
+                                        </svg>
+                                        PAR
+                                    </div>
+                                </td>
+                                <td>Mar 20, 2026</td>
+                                <td>Air France</td>
+                                <td><span class="status-badge confirmed">Confirmed</span></td>
+                                <td><button class="view-btn">View</button></td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="route-cell">
+                                        PAR
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2">
+                                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                                            <polyline points="12 5 19 12 12 19"></polyline>
+                                        </svg>
+                                        NYC
+                                    </div>
+                                </td>
+                                <td>Mar 25, 2026</td>
+                                <td>Delta</td>
+                                <td><span class="status-badge pending">Pending</span></td>
+                                <td><button class="view-btn">View</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- ============ SEARCH FLIGHTS VIEW ============ -->
+            <div id="searchView" class="view-section">
+                <div class="search-flights-card">
+                    <h2>Search Flights</h2>
+                    <p class="search-subtitle">Find your perfect flight from our premium airline partners</p>
+
+                    <form class="search-form" id="flightSearchForm">
+                        <div class="search-row">
+                            <div class="search-field">
+                                <label>From</label>
+                                <div class="search-input-wrapper">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                        stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                        <path d="M12 21.7C17.3 17 20 13 20 10a8 8 0 1 0-16 0c0 3 2.7 7 8 11.7z"></path>
+                                    </svg>
+                                    <input type="text" id="searchFrom" placeholder="City or Airport" required>
+                                </div>
+                            </div>
+
+                            <button type="button" class="swap-btn" onclick="swapLocations()">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <polyline points="17 1 21 5 17 9"></polyline>
+                                    <path d="M3 11V9a4 4 0 0 1 4-4h14"></path>
+                                    <polyline points="7 23 3 19 7 15"></polyline>
+                                    <path d="M21 13v2a4 4 0 0 1-4 4H3"></path>
+                                </svg>
+                            </button>
+
+                            <div class="search-field">
+                                <label>To</label>
+                                <div class="search-input-wrapper">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                        stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                        <path d="M12 21.7C17.3 17 20 13 20 10a8 8 0 1 0-16 0c0 3 2.7 7 8 11.7z"></path>
+                                    </svg>
+                                    <input type="text" id="searchTo" placeholder="City or Airport" required>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="search-row">
+                            <div class="search-field">
+                                <label>Departure Date</label>
+                                <div class="search-input-wrapper">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                        stroke="currentColor" stroke-width="2">
+                                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                        <line x1="16" y1="2" x2="16" y2="6"></line>
+                                        <line x1="8" y1="2" x2="8" y2="6"></line>
+                                        <line x1="3" y1="10" x2="21" y2="10"></line>
+                                    </svg>
+                                    <input type="date" id="departDate" required>
+                                </div>
+                            </div>
+
+                            <div class="search-field">
+                                <label>Return Date (Optional)</label>
+                                <div class="search-input-wrapper">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                        stroke="currentColor" stroke-width="2">
+                                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                        <line x1="16" y1="2" x2="16" y2="6"></line>
+                                        <line x1="8" y1="2" x2="8" y2="6"></line>
+                                        <line x1="3" y1="10" x2="21" y2="10"></line>
+                                    </svg>
+                                    <input type="date" id="returnDate">
+                                </div>
+                            </div>
+
+                            <div class="search-field">
+                                <label>Passengers</label>
+                                <div class="search-input-wrapper">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                        stroke="currentColor" stroke-width="2">
+                                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                        <circle cx="9" cy="7" r="4"></circle>
+                                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                        <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                                    </svg>
+                                    <select id="passengers">
+                                        <option value="1">1 Passenger</option>
+                                        <option value="2">2 Passengers</option>
+                                        <option value="3">3 Passengers</option>
+                                        <option value="4">4 Passengers</option>
+                                        <option value="5">5+ Passengers</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="search-field">
+                                <label>Class</label>
+                                <div class="search-input-wrapper">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                        stroke="currentColor" stroke-width="2">
+                                        <polygon
+                                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                        </polygon>
+                                    </svg>
+                                    <select id="travelClass">
+                                        <option value="economy">Economy</option>
+                                        <option value="business">Business</option>
+                                        <option value="first">First Class</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary search-submit">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <circle cx="11" cy="11" r="8"></circle>
+                                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                            </svg>
+                            Search Flights
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Search Results -->
+                <div id="searchResults" class="search-results" style="display: none;">
+                    <h3>Available Flights</h3>
+                    <div class="results-list" id="resultsList"></div>
+                </div>
+            </div>
+
+            <!-- ============ CHECK STATUS VIEW ============ -->
+            <div id="statusView" class="view-section">
+                <div class="status-card">
+                    <h2>Check Flight Status</h2>
+                    <p class="search-subtitle">Track your flight in real-time</p>
+
+                    <form class="status-form" id="statusForm">
+                        <div class="status-tabs">
+                            <button type="button" class="status-tab active" data-type="number">By Flight Number</button>
+                            <button type="button" class="status-tab" data-type="route">By Route</button>
+                        </div>
+
+                        <div id="numberSearch" class="status-search-type active">
+                            <div class="search-field">
+                                <label>Flight Number</label>
+                                <div class="search-input-wrapper">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                        stroke="currentColor" stroke-width="2">
+                                        <path
+                                            d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z" />
+                                    </svg>
+                                    <input type="text" id="flightNumber" placeholder="e.g. BA 117">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div id="routeSearch" class="status-search-type">
+                            <div class="search-row">
+                                <div class="search-field">
+                                    <label>From</label>
+                                    <div class="search-input-wrapper">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2">
+                                            <circle cx="12" cy="10" r="3"></circle>
+                                            <path d="M12 21.7C17.3 17 20 13 20 10a8 8 0 1 0-16 0c0 3 2.7 7 8 11.7z">
+                                            </path>
+                                        </svg>
+                                        <input type="text" id="statusFrom" placeholder="Departure city">
+                                    </div>
+                                </div>
+                                <div class="search-field">
+                                    <label>To</label>
+                                    <div class="search-input-wrapper">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                            stroke="currentColor" stroke-width="2">
+                                            <circle cx="12" cy="10" r="3"></circle>
+                                            <path d="M12 21.7C17.3 17 20 13 20 10a8 8 0 1 0-16 0c0 3 2.7 7 8 11.7z">
+                                            </path>
+                                        </svg>
+                                        <input type="text" id="statusTo" placeholder="Arrival city">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="search-field">
+                            <label>Date</label>
+                            <div class="search-input-wrapper">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                                </svg>
+                                <input type="date" id="statusDate">
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary search-submit">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                            Check Status
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Status Result -->
+                <div id="statusResult" class="status-result" style="display: none;">
+                    <div class="status-result-card">
+                        <div class="status-header">
+                            <div class="status-flight-info">
+                                <h3>BA 117</h3>
+                                <span>British Airways</span>
+                            </div>
+                            <div class="status-indicator on-time">
+                                <span class="status-dot"></span>
+                                On Time
+                            </div>
+                        </div>
+
+                        <div class="status-timeline">
+                            <div class="status-point departure">
+                                <div class="status-point-time">11:30 AM</div>
+                                <div class="status-point-code">JFK</div>
+                                <div class="status-point-city">New York</div>
+                                <div class="status-point-status">Departed</div>
+                            </div>
+
+                            <div class="status-progress">
+                                <div class="status-progress-bar" style="width: 65%;"></div>
+                                <div class="status-plane" style="left: 65%;">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                        <path
+                                            d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z" />
+                                    </svg>
+                                </div>
+                            </div>
+
+                            <div class="status-point arrival">
+                                <div class="status-point-time">7:30 PM</div>
+                                <div class="status-point-code">LHR</div>
+                                <div class="status-point-city">London</div>
+                                <div class="status-point-status">Expected</div>
+                            </div>
+                        </div>
+
+                        <div class="status-details">
+                            <div class="status-detail-item">
+                                <span class="label">Duration</span>
+                                <span class="value">8h 00m</span>
+                            </div>
+                            <div class="status-detail-item">
+                                <span class="label">Aircraft</span>
+                                <span class="value">Boeing 777-300ER</span>
+                            </div>
+                            <div class="status-detail-item">
+                                <span class="label">Gate</span>
+                                <span class="value">B42</span>
+                            </div>
+                            <div class="status-detail-item">
+                                <span class="label">Terminal</span>
+                                <span class="value">Terminal 5</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ============ BOOKING MODAL ============ -->
+            <div id="bookingModal" class="modal">
+                <div class="modal-overlay"></div>
+                <div class="modal-content">
+                    <button class="modal-close" onclick="closeBookingModal()">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <line x1="18" y1="6" x2="6" y2="18"></line>
+                            <line x1="6" y1="6" x2="18" y2="18"></line>
+                        </svg>
+                    </button>
+
+                    <h2>Complete Your Booking</h2>
+
+                    <div class="booking-flight-summary" id="bookingFlightSummary">
+                        <!-- Flight details will be inserted here -->
+                    </div>
+
+                    <form class="booking-form" id="bookingForm">
+                        <h3>Passenger Details</h3>
+
+                        <div class="passenger-details">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>First Name</label>
+                                    <input type="text" id="passengerFirst" placeholder="John" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Last Name</label>
+                                    <input type="text" id="passengerLast" placeholder="Doe" required>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Email</label>
+                                    <input type="email" id="passengerEmail" placeholder="john@example.com" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Phone</label>
+                                    <input type="tel" id="passengerPhone" placeholder="+1 (555) 000-0000">
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Date of Birth</label>
+                                    <input type="date" id="passengerDob" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>Passport Number</label>
+                                    <input type="text" id="passengerPassport" placeholder="AB1234567">
+                                </div>
+                            </div>
+                        </div>
+
+                        <h3>Payment Details</h3>
+
+                        <div class="payment-details">
+                            <div class="form-group">
+                                <label>Card Number</label>
+                                <input type="text" id="cardNumber" placeholder="4242 4242 4242 4242" required>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Expiry Date</label>
+                                    <input type="text" id="cardExpiry" placeholder="MM/YY" required>
+                                </div>
+                                <div class="form-group">
+                                    <label>CVV</label>
+                                    <input type="text" id="cardCvv" placeholder="123" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Cardholder Name</label>
+                                <input type="text" id="cardName" placeholder="JOHN DOE" required>
+                            </div>
+                        </div>
+
+                        <div class="booking-total">
+                            <span>Total Amount:</span>
+                            <span class="total-price" id="bookingTotal">$0</span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary booking-submit">
+                            Confirm Booking
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        // View switching
+        const sidebarLinks = document.querySelectorAll('.sidebar-link[data-view]');
+        const viewSections = document.querySelectorAll('.view-section');
+        const viewTitle = document.getElementById('viewTitle');
+
+        const viewTitles = {
+            dashboard: 'Welcome back, John',
+            search: 'Search Flights',
+            trips: 'My Trips',
+            status: 'Check Flight Status',
+            wallet: 'Wallet',
+            rewards: 'Rewards'
+        };
+
+        sidebarLinks.forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const view = link.dataset.view;
+
+                // Update active link
+                sidebarLinks.forEach(l => l.classList.remove('active'));
+                link.classList.add('active');
+
+                // Show corresponding view
+                viewSections.forEach(section => section.classList.remove('active'));
+                const targetView = document.getElementById(view + 'View');
+                if (targetView) {
+                    targetView.classList.add('active');
+                }
+
+                // Update title
+                viewTitle.textContent = viewTitles[view] || 'Dashboard';
+            });
+        });
+
+        // View All links
+        document.querySelectorAll('.view-all-link[data-view]').forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const view = link.dataset.view;
+                const sidebarLink = document.querySelector(`.sidebar-link[data-view="${view}"]`);
+                if (sidebarLink) sidebarLink.click();
+            });
+        });
+
+        // Swap locations
+        function swapLocations() {
+            const from = document.getElementById('searchFrom');
+            const to = document.getElementById('searchTo');
+            const temp = from.value;
+            from.value = to.value;
+            to.value = temp;
+        }
+
+        // Status tabs
+        document.querySelectorAll('.status-tab').forEach(tab => {
+            tab.addEventListener('click', () => {
+                document.querySelectorAll('.status-tab').forEach(t => t.classList.remove('active'));
+                document.querySelectorAll('.status-search-type').forEach(s => s.classList.remove('active'));
+
+                tab.classList.add('active');
+                const type = tab.dataset.type;
+                document.getElementById(type + 'Search').classList.add('active');
+            });
+        });
+
+        // Flight search form
+        document.getElementById('flightSearchForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+
+            // Simulate search results
+            const results = [
+                { id: 1, airline: 'British Airways', flight: 'BA 117', from: 'JFK', to: 'LHR', depart: '11:30 AM', arrive: '7:30 PM', duration: '8h 00m', price: 1250, class: 'Economy' },
+                { id: 2, airline: 'Virgin Atlantic', flight: 'VS 4', from: 'JFK', to: 'LHR', depart: '9:00 AM', arrive: '5:00 PM', duration: '8h 00m', price: 1180, class: 'Economy' },
+                { id: 3, airline: 'American Airlines', flight: 'AA 100', from: 'JFK', to: 'LHR', depart: '6:30 PM', arrive: '6:30 AM', duration: '7h 00m', price: 1320, class: 'Economy' }
+            ];
+
+            displaySearchResults(results);
+        });
+
+        function displaySearchResults(results) {
+            const resultsContainer = document.getElementById('searchResults');
+            const resultsList = document.getElementById('resultsList');
+
+            resultsList.innerHTML = results.map(flight => `
+                <div class="flight-result-card">
+                    <div class="result-airline">
+                        <span class="airline-name">${flight.airline}</span>
+                        <span class="flight-num">${flight.flight}</span>
+                    </div>
+                    <div class="result-route">
+                        <div class="result-point">
+                            <span class="time">${flight.depart}</span>
+                            <span class="code">${flight.from}</span>
+                        </div>
+                        <div class="result-duration">
+                            <span>${flight.duration}</span>
+                            <div class="duration-line"></div>
+                            <span>Direct</span>
+                        </div>
+                        <div class="result-point">
+                            <span class="time">${flight.arrive}</span>
+                            <span class="code">${flight.to}</span>
+                        </div>
+                    </div>
+                    <div class="result-price">
+                        <span class="price">$${flight.price}</span>
+                        <span class="class">${flight.class}</span>
+                    </div>
+                    <button class="btn btn-primary" onclick="openBookingModal(${JSON.stringify(flight).replace(/"/g, '&quot;')})">Book Now</button>
+                </div>
+            `).join('');
+
+            resultsContainer.style.display = 'block';
+        }
+
+        // Booking modal
+        function openBookingModal(flight) {
+            const modal = document.getElementById('bookingModal');
+            const summary = document.getElementById('bookingFlightSummary');
+            const total = document.getElementById('bookingTotal');
+
+            summary.innerHTML = `
+                <div class="booking-summary-content">
+                    <div class="summary-airline">${flight.airline} - ${flight.flight}</div>
+                    <div class="summary-route">${flight.from} → ${flight.to}</div>
+                    <div class="summary-time">${flight.depart} - ${flight.arrive}</div>
+                </div>
+            `;
+
+            total.textContent = '$' + flight.price;
+            modal.classList.add('active');
+        }
+
+        function closeBookingModal() {
+            document.getElementById('bookingModal').classList.remove('active');
+        }
+
+        document.querySelector('.modal-overlay').addEventListener('click', closeBookingModal);
+
+        // Booking form
+        document.getElementById('bookingForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Booking confirmed! Check your email for confirmation.');
+            closeBookingModal();
+        });
+
+        // Status form
+        document.getElementById('statusForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            document.getElementById('statusResult').style.display = 'block';
+        });
+
+        // Set today's date as default
+        const today = new Date().toISOString().split('T')[0];
+        document.getElementById('departDate').value = today;
+        document.getElementById('statusDate').value = today;
+
+        // Handle URL hash navigation
+        function handleHashNavigation() {
+            const hash = window.location.hash.replace('#', '');
+            if (hash) {
+                const sidebarLink = document.querySelector(`.sidebar-link[data-view="${hash}"]`);
+                if (sidebarLink) {
+                    sidebarLink.click();
+                }
+            }
+        }
+
+        // Check hash on page load
+        handleHashNavigation();
+
+        // Listen for hash changes
+        window.addEventListener('hashchange', handleHashNavigation);
+    </script>
+</body>
+
+</html>

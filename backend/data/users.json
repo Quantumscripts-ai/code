@@ -1,0 +1,157 @@
+[
+    {
+        "id": "usr-001",
+        "email": "john.smith@email.com",
+        "firstName": "John",
+        "lastName": "Smith",
+        "phone": "+1-555-234-5678",
+        "avatar": "https://randomuser.me/api/portraits/men/32.jpg",
+        "dateOfBirth": "1985-06-15",
+        "nationality": "American",
+        "passportNumber": "US12345678",
+        "passportExpiry": "2028-06-15",
+        "frequentFlyerPrograms": [
+            {
+                "airline": "Emirates",
+                "memberId": "EK-789456123",
+                "tier": "Platinum"
+            },
+            {
+                "airline": "British Airways",
+                "memberId": "BA-456123789",
+                "tier": "Gold"
+            }
+        ],
+        "preferences": {
+            "seatPreference": "Window",
+            "mealPreference": "Vegetarian",
+            "currency": "USD",
+            "notifications": true
+        },
+        "createdAt": "2024-01-15T10:30:00Z",
+        "totalTrips": 24,
+        "totalMiles": 156780
+    },
+    {
+        "id": "usr-002",
+        "email": "sarah.johnson@email.com",
+        "firstName": "Sarah",
+        "lastName": "Johnson",
+        "phone": "+1-555-345-6789",
+        "avatar": "https://randomuser.me/api/portraits/women/44.jpg",
+        "dateOfBirth": "1990-03-22",
+        "nationality": "American",
+        "passportNumber": "US23456789",
+        "passportExpiry": "2029-03-22",
+        "frequentFlyerPrograms": [
+            {
+                "airline": "Delta",
+                "memberId": "DL-123456789",
+                "tier": "Diamond"
+            }
+        ],
+        "preferences": {
+            "seatPreference": "Aisle",
+            "mealPreference": "Standard",
+            "currency": "USD",
+            "notifications": true
+        },
+        "createdAt": "2024-02-20T14:45:00Z",
+        "totalTrips": 18,
+        "totalMiles": 98450
+    },
+    {
+        "id": "usr-003",
+        "email": "michael.chen@email.com",
+        "firstName": "Michael",
+        "lastName": "Chen",
+        "phone": "+1-555-456-7890",
+        "avatar": "https://randomuser.me/api/portraits/men/67.jpg",
+        "dateOfBirth": "1982-11-08",
+        "nationality": "American",
+        "passportNumber": "US34567890",
+        "passportExpiry": "2027-11-08",
+        "frequentFlyerPrograms": [
+            {
+                "airline": "Singapore Airlines",
+                "memberId": "SQ-987654321",
+                "tier": "PPS Club"
+            },
+            {
+                "airline": "Japan Airlines",
+                "memberId": "JL-654321987",
+                "tier": "Sapphire"
+            }
+        ],
+        "preferences": {
+            "seatPreference": "Window",
+            "mealPreference": "Asian Vegetarian",
+            "currency": "USD",
+            "notifications": false
+        },
+        "createdAt": "2023-11-05T09:15:00Z",
+        "totalTrips": 42,
+        "totalMiles": 287650
+    },
+    {
+        "id": "usr-004",
+        "email": "emma.wilson@email.com",
+        "firstName": "Emma",
+        "lastName": "Wilson",
+        "phone": "+44-20-7946-0958",
+        "avatar": "https://randomuser.me/api/portraits/women/28.jpg",
+        "dateOfBirth": "1995-07-30",
+        "nationality": "British",
+        "passportNumber": "UK45678901",
+        "passportExpiry": "2030-07-30",
+        "frequentFlyerPrograms": [
+            {
+                "airline": "British Airways",
+                "memberId": "BA-789123456",
+                "tier": "Silver"
+            }
+        ],
+        "preferences": {
+            "seatPreference": "Aisle",
+            "mealPreference": "Halal",
+            "currency": "GBP",
+            "notifications": true
+        },
+        "createdAt": "2024-05-12T16:20:00Z",
+        "totalTrips": 8,
+        "totalMiles": 45230
+    },
+    {
+        "id": "usr-005",
+        "email": "david.martinez@email.com",
+        "firstName": "David",
+        "lastName": "Martinez",
+        "phone": "+1-555-567-8901",
+        "avatar": "https://randomuser.me/api/portraits/men/45.jpg",
+        "dateOfBirth": "1978-12-03",
+        "nationality": "American",
+        "passportNumber": "US56789012",
+        "passportExpiry": "2026-12-03",
+        "frequentFlyerPrograms": [
+            {
+                "airline": "American Airlines",
+                "memberId": "AA-321654987",
+                "tier": "Executive Platinum"
+            },
+            {
+                "airline": "Qantas",
+                "memberId": "QF-147258369",
+                "tier": "Gold"
+            }
+        ],
+        "preferences": {
+            "seatPreference": "Window",
+            "mealPreference": "Kosher",
+            "currency": "USD",
+            "notifications": true
+        },
+        "createdAt": "2023-08-28T11:00:00Z",
+        "totalTrips": 56,
+        "totalMiles": 425890
+    }
+]

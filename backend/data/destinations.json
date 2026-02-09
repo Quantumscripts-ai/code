@@ -1,0 +1,287 @@
+[
+    {
+        "id": "dest-001",
+        "city": "Paris",
+        "country": "France",
+        "airport": "Charles de Gaulle International Airport",
+        "airportCode": "CDG",
+        "description": "The City of Light, famous for the Eiffel Tower, world-class cuisine, and romantic ambiance.",
+        "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600&q=80",
+        "averagePrice": 650,
+        "currency": "USD",
+        "popularMonths": [
+            "April",
+            "May",
+            "June",
+            "September",
+            "October"
+        ],
+        "rating": 4.8,
+        "reviews": 12453,
+        "highlights": [
+            "Eiffel Tower",
+            "Louvre Museum",
+            "Notre-Dame",
+            "Champs-Élysées"
+        ],
+        "flightDuration": "8h 30m",
+        "timezone": "CET (UTC+1)",
+        "featured": true
+    },
+    {
+        "id": "dest-002",
+        "city": "London",
+        "country": "United Kingdom",
+        "airport": "Heathrow Airport",
+        "airportCode": "LHR",
+        "description": "A historic metropolis blending centuries of tradition with cutting-edge culture and innovation.",
+        "image": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=600&q=80",
+        "averagePrice": 580,
+        "currency": "USD",
+        "popularMonths": [
+            "May",
+            "June",
+            "July",
+            "August",
+            "September"
+        ],
+        "rating": 4.7,
+        "reviews": 15678,
+        "highlights": [
+            "Big Ben",
+            "Tower of London",
+            "British Museum",
+            "Buckingham Palace"
+        ],
+        "flightDuration": "7h 45m",
+        "timezone": "GMT (UTC+0)",
+        "featured": true
+    },
+    {
+        "id": "dest-003",
+        "city": "Tokyo",
+        "country": "Japan",
+        "airport": "Narita International Airport",
+        "airportCode": "NRT",
+        "description": "Where ancient temples meet neon-lit streets in the world's most futuristic city.",
+        "image": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=600&q=80",
+        "averagePrice": 1200,
+        "currency": "USD",
+        "popularMonths": [
+            "March",
+            "April",
+            "October",
+            "November"
+        ],
+        "rating": 4.9,
+        "reviews": 18234,
+        "highlights": [
+            "Shibuya Crossing",
+            "Senso-ji Temple",
+            "Mt. Fuji",
+            "Akihabara"
+        ],
+        "flightDuration": "14h 20m",
+        "timezone": "JST (UTC+9)",
+        "featured": true
+    },
+    {
+        "id": "dest-004",
+        "city": "Dubai",
+        "country": "United Arab Emirates",
+        "airport": "Dubai International Airport",
+        "airportCode": "DXB",
+        "description": "A dazzling oasis of luxury, innovation, and world-record-breaking architecture.",
+        "image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&q=80",
+        "averagePrice": 850,
+        "currency": "USD",
+        "popularMonths": [
+            "November",
+            "December",
+            "January",
+            "February",
+            "March"
+        ],
+        "rating": 4.8,
+        "reviews": 9876,
+        "highlights": [
+            "Burj Khalifa",
+            "Palm Jumeirah",
+            "Dubai Mall",
+            "Desert Safari"
+        ],
+        "flightDuration": "12h 15m",
+        "timezone": "GST (UTC+4)",
+        "featured": true
+    },
+    {
+        "id": "dest-005",
+        "city": "New York",
+        "country": "United States",
+        "airport": "John F. Kennedy International Airport",
+        "airportCode": "JFK",
+        "description": "The city that never sleeps, offering world-famous landmarks and endless entertainment.",
+        "image": "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=600&q=80",
+        "averagePrice": 420,
+        "currency": "USD",
+        "popularMonths": [
+            "April",
+            "May",
+            "September",
+            "October",
+            "December"
+        ],
+        "rating": 4.7,
+        "reviews": 21345,
+        "highlights": [
+            "Statue of Liberty",
+            "Central Park",
+            "Times Square",
+            "Broadway"
+        ],
+        "flightDuration": "1h 30m",
+        "timezone": "EST (UTC-5)",
+        "featured": true
+    },
+    {
+        "id": "dest-006",
+        "city": "Bali",
+        "country": "Indonesia",
+        "airport": "Ngurah Rai International Airport",
+        "airportCode": "DPS",
+        "description": "A tropical paradise of pristine beaches, lush rice terraces, and serene temples.",
+        "image": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600&q=80",
+        "averagePrice": 1100,
+        "currency": "USD",
+        "popularMonths": [
+            "April",
+            "May",
+            "June",
+            "September",
+            "October"
+        ],
+        "rating": 4.9,
+        "reviews": 14567,
+        "highlights": [
+            "Ubud Rice Terraces",
+            "Tanah Lot Temple",
+            "Seminyak Beach",
+            "Mount Batur"
+        ],
+        "flightDuration": "18h 45m",
+        "timezone": "WITA (UTC+8)",
+        "featured": true
+    },
+    {
+        "id": "dest-007",
+        "city": "Sydney",
+        "country": "Australia",
+        "airport": "Sydney Kingsford Smith Airport",
+        "airportCode": "SYD",
+        "description": "Sun-drenched harbor city with iconic landmarks and laid-back coastal vibes.",
+        "image": "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?w=600&q=80",
+        "averagePrice": 1450,
+        "currency": "USD",
+        "popularMonths": [
+            "December",
+            "January",
+            "February",
+            "March"
+        ],
+        "rating": 4.8,
+        "reviews": 11234,
+        "highlights": [
+            "Sydney Opera House",
+            "Harbour Bridge",
+            "Bondi Beach",
+            "Darling Harbour"
+        ],
+        "flightDuration": "21h 30m",
+        "timezone": "AEST (UTC+10)",
+        "featured": false
+    },
+    {
+        "id": "dest-008",
+        "city": "Rome",
+        "country": "Italy",
+        "airport": "Leonardo da Vinci International Airport",
+        "airportCode": "FCO",
+        "description": "The Eternal City, where ancient history and la dolce vita intertwine magnificently.",
+        "image": "https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=600&q=80",
+        "averagePrice": 720,
+        "currency": "USD",
+        "popularMonths": [
+            "April",
+            "May",
+            "September",
+            "October"
+        ],
+        "rating": 4.8,
+        "reviews": 16789,
+        "highlights": [
+            "Colosseum",
+            "Vatican City",
+            "Trevi Fountain",
+            "Roman Forum"
+        ],
+        "flightDuration": "9h 45m",
+        "timezone": "CET (UTC+1)",
+        "featured": false
+    },
+    {
+        "id": "dest-009",
+        "city": "Singapore",
+        "country": "Singapore",
+        "airport": "Changi Airport",
+        "airportCode": "SIN",
+        "description": "A futuristic garden city blending diverse cultures with stunning modern architecture.",
+        "image": "https://images.unsplash.com/photo-1525625293386-3f8f99389edd?w=600&q=80",
+        "averagePrice": 980,
+        "currency": "USD",
+        "popularMonths": [
+            "February",
+            "March",
+            "July",
+            "August"
+        ],
+        "rating": 4.9,
+        "reviews": 13456,
+        "highlights": [
+            "Marina Bay Sands",
+            "Gardens by the Bay",
+            "Sentosa Island",
+            "Orchard Road"
+        ],
+        "flightDuration": "18h 20m",
+        "timezone": "SGT (UTC+8)",
+        "featured": false
+    },
+    {
+        "id": "dest-010",
+        "city": "Barcelona",
+        "country": "Spain",
+        "airport": "Barcelona-El Prat Airport",
+        "airportCode": "BCN",
+        "description": "A vibrant coastal gem known for Gaudí's masterpieces and Mediterranean charm.",
+        "image": "https://images.unsplash.com/photo-1583422409516-2895a77efded?w=600&q=80",
+        "averagePrice": 620,
+        "currency": "USD",
+        "popularMonths": [
+            "May",
+            "June",
+            "September",
+            "October"
+        ],
+        "rating": 4.7,
+        "reviews": 14890,
+        "highlights": [
+            "Sagrada Familia",
+            "Park Güell",
+            "La Rambla",
+            "Gothic Quarter"
+        ],
+        "flightDuration": "8h 55m",
+        "timezone": "CET (UTC+1)",
+        "featured": false
+    }
+]
